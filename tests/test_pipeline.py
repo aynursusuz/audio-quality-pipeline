@@ -1,3 +1,5 @@
+"""Tests for the audio quality pipeline."""
+
 import json
 import struct
 import sys

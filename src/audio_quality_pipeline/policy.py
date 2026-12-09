@@ -1,3 +1,5 @@
+"""Threshold policy that turns signal features into decisions."""
+
 from __future__ import annotations
 
 import json

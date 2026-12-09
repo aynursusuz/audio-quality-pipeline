@@ -1,3 +1,5 @@
+"""WAV decoding and signal feature extraction."""
+
 from __future__ import annotations
 
 import array

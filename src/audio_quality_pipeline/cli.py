@@ -1,3 +1,5 @@
+"""Command-line entry point for the quality-control pipeline."""
+
 from __future__ import annotations
 
 import argparse

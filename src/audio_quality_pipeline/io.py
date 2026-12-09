@@ -1,3 +1,5 @@
+"""Manifest and directory readers and JSONL writing helpers."""
+
 from __future__ import annotations
 
 import hashlib

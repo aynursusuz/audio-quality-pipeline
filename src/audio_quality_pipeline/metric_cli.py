@@ -1,3 +1,5 @@
+"""Command-line entry point for running optional model-based metrics."""
+
 from __future__ import annotations
 
 import argparse

@@ -1,3 +1,5 @@
+"""Data classes shared across the pipeline."""
+
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass, field
